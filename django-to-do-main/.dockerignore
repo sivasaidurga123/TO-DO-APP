@@ -1,4 +1,5 @@
 volume
+Dockerfile
 README.md   
 docker-compose.yml
 LICENSE
